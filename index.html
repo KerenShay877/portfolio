@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -18,10 +18,15 @@
   <!-- ===== NAVBAR ===== -->
   <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
     <div class="container">
-      <a class="navbar-brand" href="#hero">Shay<span>.</span></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-        <i class="fas fa-bars"></i>
-      </button>
+      <a class="navbar-brand" href="#hero">Shay</a>
+      <div class="d-flex align-items-center gap-2">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
       <div class="collapse navbar-collapse" id="navbarResponsive">
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
@@ -40,10 +45,9 @@
       <div class="row align-items-center">
         <div class="col-lg-7 hero-content">
           <p class="hero-subtitle">Hello, I'm</p>
-          <h1 class="hero-title">Shay Keren<span>.</span></h1>
+          <h1 class="hero-title">Shay Keren</h1>
           <p class="hero-description">
-            Aspiring software engineer passionate about building meaningful products.
-            Currently pursuing a B.Sc. in Computer Engineering at the Open University of Israel.
+            <span class="placeholder-text">[ Your tagline / short description here ]</span>
           </p>
           <div class="hero-buttons">
             <a href="#projects" class="btn-primary-custom">
@@ -56,8 +60,10 @@
         </div>
         <div class="col-lg-5 d-none d-lg-flex justify-content-center">
           <div class="hero-image-wrapper">
-            <!-- Replace src with your photo -->
-            <img class="hero-image" src="assets/img/profilepicture.png" alt="Shay Keren" />
+            <div class="hero-image-placeholder">
+              <i class="fas fa-user"></i>
+              <span>Your Photo</span>
+            </div>
           </div>
         </div>
       </div>
@@ -73,36 +79,31 @@
       </div>
       <div class="about-card">
         <div class="about-image-wrapper fade-in-left">
-          <!-- Replace with your photo -->
-          <img class="about-image" src="assets/img/profilepicture.png" alt="Shay Keren" />
+          <div class="about-image-placeholder">
+            <i class="fas fa-camera"></i>
+            <span>Your Photo Here</span>
+          </div>
         </div>
         <div class="about-content fade-in-right">
-          <h3>Software Engineer & Problem Solver</h3>
-          <p>
-            I'm a 2nd year student for a Bachelor of Science in Computer Engineering at the Open University of Israel.
-            I'm driven by curiosity and a desire to turn ideas into real-world applications.
-          </p>
-          <p>
-            I'm looking for a student position to gain hands-on experience in software development and apply
-            the theory I've learned in practice. I enjoy working across the full stack and am always eager to
-            learn new technologies.
-          </p>
+          <h3>[ Your Title / Role ]</h3>
+          <p class="placeholder-text">[ Write a short introduction about yourself here. Who are you, what do you do, what drives you? ]</p>
+          <p class="placeholder-text">[ Add more details about your goals, interests, or what you're looking for. ]</p>
           <div class="about-info">
             <div class="about-info-item">
               <i class="fas fa-graduation-cap"></i>
-              <span>B.Sc. Computer Engineering</span>
+              <span>[ Your Degree ]</span>
             </div>
             <div class="about-info-item">
               <i class="fas fa-university"></i>
-              <span>Open University of Israel</span>
+              <span>[ University Name ]</span>
             </div>
             <div class="about-info-item">
               <i class="fas fa-map-marker-alt"></i>
-              <span>Israel</span>
+              <span>[ Location ]</span>
             </div>
             <div class="about-info-item">
               <i class="fas fa-bookmark"></i>
-              <span>2nd Year Student</span>
+              <span>[ Year / Status ]</span>
             </div>
           </div>
           <div class="d-flex gap-3 mt-4">
@@ -132,7 +133,7 @@
       </div>
       <div class="skills-grid">
         <div class="skill-category fade-in">
-          <div class="skill-category-icon blue">
+          <div class="skill-category-icon purple">
             <i class="fas fa-code"></i>
           </div>
           <h4>Languages</h4>
@@ -147,7 +148,7 @@
           </div>
         </div>
         <div class="skill-category fade-in">
-          <div class="skill-category-icon cyan">
+          <div class="skill-category-icon pink">
             <i class="fas fa-layer-group"></i>
           </div>
           <h4>Frameworks & Libraries</h4>
@@ -162,7 +163,7 @@
           </div>
         </div>
         <div class="skill-category fade-in">
-          <div class="skill-category-icon green">
+          <div class="skill-category-icon violet">
             <i class="fas fa-tools"></i>
           </div>
           <h4>Tools & Platforms</h4>
@@ -176,7 +177,7 @@
           </div>
         </div>
         <div class="skill-category fade-in">
-          <div class="skill-category-icon purple">
+          <div class="skill-category-icon fuchsia">
             <i class="fas fa-database"></i>
           </div>
           <h4>Databases & Backend</h4>
@@ -202,41 +203,34 @@
         <div class="section-divider"></div>
       </div>
       <div class="timeline">
-        <!-- Experience Item 1 -->
-        <div class="timeline-item fade-in-left">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">2023 - Present</span>
-            <h4>B.Sc. Computer Engineering</h4>
-            <h5>Open University of Israel</h5>
-            <p>
-              Pursuing a Bachelor of Science in Computer Engineering with coursework in systems programming,
-              data structures, algorithms, and software engineering.
-            </p>
-          </div>
-        </div>
-        <!-- Experience Item 2 - Placeholder -->
-        <div class="timeline-item timeline-placeholder fade-in-right">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Upcoming</span>
-            <h4>Your Experience Here</h4>
-            <h5>Company / Organization</h5>
-            <p>
-              Add your work experience, internships, or other professional roles here.
-            </p>
-          </div>
-        </div>
-        <!-- Experience Item 3 - Placeholder -->
+        <!-- Placeholder Experience 1 -->
         <div class="timeline-item timeline-placeholder fade-in-left">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <span class="timeline-date">Upcoming</span>
-            <h4>Another Experience</h4>
-            <h5>Company / Organization</h5>
-            <p>
-              Add another experience entry here as your career progresses.
-            </p>
+            <span class="timeline-date">[ Date ]</span>
+            <h4>[ Job Title / Degree ]</h4>
+            <h5>[ Company / University ]</h5>
+            <p>[ Describe your role, responsibilities, or coursework here. ]</p>
+          </div>
+        </div>
+        <!-- Placeholder Experience 2 -->
+        <div class="timeline-item timeline-placeholder fade-in-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">[ Date ]</span>
+            <h4>[ Job Title / Degree ]</h4>
+            <h5>[ Company / University ]</h5>
+            <p>[ Describe your role, responsibilities, or coursework here. ]</p>
+          </div>
+        </div>
+        <!-- Placeholder Experience 3 -->
+        <div class="timeline-item timeline-placeholder fade-in-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">[ Date ]</span>
+            <h4>[ Job Title / Degree ]</h4>
+            <h5>[ Company / University ]</h5>
+            <p>[ Describe your role, responsibilities, or coursework here. ]</p>
           </div>
         </div>
       </div>
@@ -252,18 +246,17 @@
         <div class="section-divider"></div>
         <p class="section-description">A selection of projects I've built or contributed to</p>
       </div>
-      <div class="row g-4">
+      <div class="row g-4 justify-content-center">
 
-        <!-- ===== MicroShop - Featured Project ===== -->
-        <div class="col-lg-6 col-md-6 fade-in">
+        <!-- MicroShop -->
+        <div class="col-lg-8 col-md-10 fade-in">
           <div class="project-card">
             <div class="project-image-wrapper">
-              <!-- Replace with a project screenshot -->
               <img src="assets/img/portfolio/microshop-placeholder.png" alt="MicroShop"
                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
               <div class="project-image-placeholder" style="display:none;">
                 <i class="fas fa-store"></i>
-                <span>MicroShop Screenshot</span>
+                <span>Add a MicroShop screenshot here</span>
               </div>
               <span class="project-badge featured">Featured</span>
             </div>
@@ -293,320 +286,12 @@
           </div>
         </div>
 
-        <!-- ===== Existing Project: Assembler ===== -->
-        <div class="col-lg-6 col-md-6 fade-in">
-          <div class="project-card">
-            <div class="project-image-wrapper">
-              <img src="assets/img/portfolio/assembler.png" alt="Assembler Project"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="project-image-placeholder" style="display:none;">
-                <i class="fas fa-microchip"></i>
-                <span>Assembler Project Screenshot</span>
-              </div>
-            </div>
-            <div class="project-body">
-              <h4>Assembler Project</h4>
-              <p>
-                A robust tool capable of translating assembly language code into executable machine code.
-                Built as part of the "Systems Programming Laboratory" course, demonstrating advanced
-                system-level programming techniques.
-              </p>
-              <div class="project-tech">
-                <span>C</span>
-                <span>Assembly</span>
-                <span>MakeFile</span>
-              </div>
-              <div class="project-links">
-                <a class="primary" href="https://github.com/KerenShay877/AssemblerProject" target="_blank">
-                  <i class="fab fa-github"></i> Source Code
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ===== Existing Project: Data Wallet ===== -->
-        <div class="col-lg-6 col-md-6 fade-in">
-          <div class="project-card">
-            <div class="project-image-wrapper">
-              <img src="assets/img/portfolio/datawallet.jpg" alt="Data Wallet"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="project-image-placeholder" style="display:none;">
-                <i class="fas fa-wallet"></i>
-                <span>Data Wallet Screenshot</span>
-              </div>
-            </div>
-            <div class="project-body">
-              <h4>Data Wallet</h4>
-              <p>
-                A secure data management system allowing hospitals to keep patient records accessible only
-                to patients. Inspired by real-life events, using encrypted communication over sockets.
-              </p>
-              <div class="project-tech">
-                <span>Python</span>
-                <span>Sockets</span>
-                <span>AEC</span>
-                <span>ECC</span>
-              </div>
-              <div class="project-links">
-                <a class="primary" href="https://github.com/KerenShay877/DataWallet" target="_blank">
-                  <i class="fab fa-github"></i> Source Code
-                </a>
-                <a class="secondary" href="https://docs.google.com/presentation/d/1oEnVhD6y0SsTPzNwUUQ7C_CsmPXtmZGT/edit?usp=sharing&ouid=116018163837080568983&rtpof=true&sd=true" target="_blank">
-                  <i class="fas fa-presentation"></i> Presentation
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ===== Existing Project: Coldplay Fansite ===== -->
-        <div class="col-lg-6 col-md-6 fade-in">
-          <div class="project-card">
-            <div class="project-image-wrapper">
-              <img src="assets/img/portfolio/coldplay.png" alt="Coldplay Fansite"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="project-image-placeholder" style="display:none;">
-                <i class="fas fa-music"></i>
-                <span>Coldplay Fansite Screenshot</span>
-              </div>
-            </div>
-            <div class="project-body">
-              <h4>Coldplay Fansite</h4>
-              <p>
-                A dynamic and immersive web project dedicated to the iconic band Coldplay.
-                Built to learn ASP.NET, MasterPages, and full-stack web development with SQL integration.
-              </p>
-              <div class="project-tech">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>ASP.NET</span>
-                <span>SQL</span>
-              </div>
-              <div class="project-links">
-                <a class="primary" href="https://github.com/KerenShay877/coldplay-fansite" target="_blank">
-                  <i class="fab fa-github"></i> Source Code
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ===== Existing Project: Airplane ===== -->
-        <div class="col-lg-6 col-md-6 fade-in">
-          <div class="project-card">
-            <div class="project-image-wrapper">
-              <img src="assets/img/portfolio/airplane.png" alt="Airplane"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="project-image-placeholder" style="display:none;">
-                <i class="fas fa-plane"></i>
-                <span>Airplane App Screenshot</span>
-              </div>
-            </div>
-            <div class="project-body">
-              <h4>Airplane</h4>
-              <p>
-                A Java Android application inspired by "Space Invaders" with a login & register system
-                using Firebase, animations, and engaging gameplay features.
-              </p>
-              <div class="project-tech">
-                <span>Java</span>
-                <span>XML</span>
-                <span>Android Studio</span>
-                <span>Firebase</span>
-              </div>
-              <div class="project-links">
-                <a class="primary" href="https://github.com/KerenShay877/airplane" target="_blank">
-                  <i class="fab fa-github"></i> Source Code
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ===== Existing Project: Colors Craze Game ===== -->
-        <div class="col-lg-6 col-md-6 fade-in">
-          <div class="project-card">
-            <div class="project-image-wrapper">
-              <img src="assets/img/portfolio/colors.png" alt="Colors Craze Game"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="project-image-placeholder" style="display:none;">
-                <i class="fas fa-palette"></i>
-                <span>Colors Craze Screenshot</span>
-              </div>
-            </div>
-            <div class="project-body">
-              <h4>Colors Craze Game</h4>
-              <p>
-                An interactive color-based game built with React featuring smooth animations and
-                a modern UI with SCSS styling.
-              </p>
-              <div class="project-tech">
-                <span>React</span>
-                <span>JavaScript</span>
-                <span>SCSS</span>
-              </div>
-              <div class="project-links">
-                <a class="primary" href="https://github.com/KerenShay877/ColorsCrazeGame" target="_blank">
-                  <i class="fab fa-github"></i> Source Code
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ===== Placeholder: More Projects Coming ===== -->
-        <div class="col-lg-6 col-md-6 fade-in">
-          <div class="project-card project-placeholder">
-            <i class="fas fa-plus-circle"></i>
-            <span>More Projects Coming Soon</span>
-          </div>
-        </div>
-
-        <!-- ===== Existing Project: Navigation Made Easy ===== -->
-        <div class="col-lg-6 col-md-6 fade-in">
-          <div class="project-card">
-            <div class="project-image-wrapper">
-              <img src="assets/img/portfolio/navigation.png" alt="Navigation Made Easy"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="project-image-placeholder" style="display:none;">
-                <i class="fas fa-compass"></i>
-                <span>Navigation Extension Screenshot</span>
-              </div>
-            </div>
-            <div class="project-body">
-              <h4>Navigation Made Easy</h4>
-              <p>
-                A Chrome extension that allows lazy people to navigate Chrome using speech recognition.
-              </p>
-              <div class="project-tech">
-                <span>Node.js</span>
-                <span>JavaScript</span>
-                <span>HTML</span>
-                <span>CSS</span>
-              </div>
-              <div class="project-links">
-                <a class="primary" href="https://github.com/KerenShay877/NavigationMadeEasy" target="_blank">
-                  <i class="fab fa-github"></i> Source Code
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ===== Existing Project: Wordle ===== -->
-        <div class="col-lg-6 col-md-6 fade-in">
-          <div class="project-card">
-            <div class="project-image-wrapper">
-              <img src="assets/img/portfolio/wordle.png" alt="Wordle"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="project-image-placeholder" style="display:none;">
-                <i class="fas fa-font"></i>
-                <span>Wordle Screenshot</span>
-              </div>
-            </div>
-            <div class="project-body">
-              <h4>Wordle</h4>
-              <p>
-                A terminal-based Wordle clone built in Python with dictionary validation and color-coded output.
-              </p>
-              <div class="project-tech">
-                <span>Python</span>
-              </div>
-              <div class="project-links">
-                <a class="primary" href="https://github.com/KerenShay877/Wordle" target="_blank">
-                  <i class="fab fa-github"></i> Source Code
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ===== Existing Project: PasswordManager ===== -->
-        <div class="col-lg-6 col-md-6 fade-in">
-          <div class="project-card">
-            <div class="project-image-wrapper">
-              <img src="assets/img/portfolio/passwordmanager.jpg" alt="Password Manager"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="project-image-placeholder" style="display:none;">
-                <i class="fas fa-key"></i>
-                <span>Password Manager Screenshot</span>
-              </div>
-            </div>
-            <div class="project-body">
-              <h4>Password Manager</h4>
-              <p>
-                A CLI password manager to save passwords securely on your computer without having to worry
-                about them being stolen.
-              </p>
-              <div class="project-tech">
-                <span>C++</span>
-              </div>
-              <div class="project-links">
-                <a class="primary" href="https://github.com/KerenShay877/PasswordManager" target="_blank">
-                  <i class="fab fa-github"></i> Source Code
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ===== Existing Project: My Terminal ===== -->
-        <div class="col-lg-6 col-md-6 fade-in">
-          <div class="project-card">
-            <div class="project-image-wrapper">
-              <img src="assets/img/portfolio/sl.gif" alt="My Terminal"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="project-image-placeholder" style="display:none;">
-                <i class="fas fa-terminal"></i>
-                <span>Terminal Screenshot</span>
-              </div>
-            </div>
-            <div class="project-body">
-              <h4>My Terminal</h4>
-              <p>
-                A recreation of terminal commands written in C, supporting chaining with semicolons,
-                pipes, and input/output redirection.
-              </p>
-              <div class="project-tech">
-                <span>C</span>
-              </div>
-              <div class="project-links">
-                <a class="primary" href="https://github.com/KerenShay877/MyTerminal" target="_blank">
-                  <i class="fab fa-github"></i> Source Code
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ===== Existing Project: AI Chatbot (WIP) ===== -->
-        <div class="col-lg-6 col-md-6 fade-in">
-          <div class="project-card">
-            <div class="project-image-wrapper">
-              <img src="assets/img/portfolio/openai.png" alt="AI Chatbot"
-                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="project-image-placeholder" style="display:none;">
-                <i class="fas fa-robot"></i>
-                <span>AI Chatbot Screenshot</span>
-              </div>
-              <span class="project-badge wip">WIP</span>
-            </div>
-            <div class="project-body">
-              <h4>AI Chatbot</h4>
-              <p>
-                An AI-powered chatbot application currently in development. More details coming soon.
-              </p>
-              <div class="project-tech">
-                <span>Python</span>
-              </div>
-              <div class="project-links">
-                <a class="secondary" href="https://github.com/KerenShay877" target="_blank">
-                  <i class="fab fa-github"></i> Coming Soon
-                </a>
-              </div>
-            </div>
+        <!-- Placeholder: More Projects -->
+        <div class="col-lg-8 col-md-10 fade-in">
+          <div class="project-card" style="border: 2px dashed var(--border); background: var(--surface); display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 300px; color: var(--text-muted); cursor: default;">
+            <i class="fas fa-plus-circle" style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.3;"></i>
+            <span style="font-weight: 600; font-size: 1.1rem;">More Projects Coming Soon</span>
+            <span style="font-size: 0.85rem; margin-top: 0.5rem; opacity: 0.6;">Add your projects here as you build them</span>
           </div>
         </div>
 
@@ -621,26 +306,21 @@
         <span class="section-label">Contact</span>
         <h2 class="section-title">Get In Touch</h2>
         <div class="section-divider"></div>
-        <p class="section-description">
-          I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
-        </p>
+        <p class="section-description">I'd love to hear from you. Reach out anytime.</p>
       </div>
-      <div class="contact-grid fade-in">
-        <div class="contact-card">
+      <div class="contact-row fade-in">
+        <a class="contact-item" href="mailto:shaikeren877@gmail.com">
           <i class="fas fa-envelope"></i>
-          <h5>Email</h5>
-          <p><a href="mailto:shaikeren877@gmail.com">shaikeren877@gmail.com</a></p>
-        </div>
-        <div class="contact-card">
+          <span>shaikeren877@gmail.com</span>
+        </a>
+        <a class="contact-item" href="https://github.com/KerenShay877" target="_blank">
           <i class="fab fa-github"></i>
-          <h5>GitHub</h5>
-          <p><a href="https://github.com/KerenShay877" target="_blank">KerenShay877</a></p>
-        </div>
-        <div class="contact-card">
+          <span>KerenShay877</span>
+        </a>
+        <a class="contact-item" href="https://www.linkedin.com/in/kerenshay/" target="_blank">
           <i class="fab fa-linkedin-in"></i>
-          <h5>LinkedIn</h5>
-          <p><a href="https://www.linkedin.com/in/kerenshay/" target="_blank">kerenshay</a></p>
-        </div>
+          <span>kerenshay</span>
+        </a>
       </div>
       <div class="contact-socials fade-in">
         <a class="btn-social github" href="https://github.com/KerenShay877" target="_blank" aria-label="GitHub">

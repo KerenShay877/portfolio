@@ -1,3 +1,27 @@
+// ===== Theme Toggle =====
+const themeToggle = document.getElementById('themeToggle');
+const themeIcon = document.getElementById('themeIcon');
+const html = document.documentElement;
+
+function setTheme(theme) {
+  html.setAttribute('data-theme', theme);
+  localStorage.setItem('portfolio-theme', theme);
+  if (themeIcon) {
+    themeIcon.className = theme === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
+  }
+}
+
+// Load saved theme
+const savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
+setTheme(savedTheme);
+
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    const current = html.getAttribute('data-theme');
+    setTheme(current === 'dark' ? 'light' : 'dark');
+  });
+}
+
 // ===== Navbar Scroll Effect =====
 const navbar = document.getElementById('mainNav');
 
@@ -74,11 +98,3 @@ function highlightNav() {
 }
 
 window.addEventListener('scroll', highlightNav);
-
-// ===== Stagger animation delays for project cards =====
-document.addEventListener('DOMContentLoaded', () => {
-  const cards = document.querySelectorAll('.project-card, .skill-category');
-  cards.forEach((card, index) => {
-    card.style.transitionDelay = `${index * 0.05}s`;
-  });
-});
