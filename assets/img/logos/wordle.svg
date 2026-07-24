@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 60" fill="none">
   <rect x="2" y="2" width="16" height="16" rx="3" fill="#538d4e"/>
   <rect x="22" y="2" width="16" height="16" rx="3" fill="#538d4e"/>
   <rect x="42" y="2" width="16" height="16" rx="3" fill="#538d4e"/>
@@ -17,5 +17,5 @@
   <rect x="62" y="42" width="16" height="16" rx="3" fill="#3a3a3c"/>
   <rect x="82" y="42" width="16" height="16" rx="3" fill="#3a3a3c"/>
 
-  <text x="110" y="40" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="800" fill="#66bb6a" letter-spacing="2">WORDLE</text>
+  <text x="110" y="39" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#66bb6a" letter-spacing="3">WORDLE</text>
 </svg>
