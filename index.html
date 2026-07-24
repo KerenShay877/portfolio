@@ -18,22 +18,21 @@
   <!-- ===== NAVBAR ===== -->
   <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
     <div class="container">
-      <a class="navbar-brand" href="#hero">Shay</a>
-      <div class="d-flex align-items-center gap-2">
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-          <i class="fas fa-moon" id="themeIcon"></i>
-        </button>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-          <i class="fas fa-bars"></i>
-        </button>
-      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </button>
       <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav ms-auto">
+        <ul class="navbar-nav m-auto align-items-center">
           <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
           <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
           <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-3">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+              <i class="fas fa-moon" id="themeIcon"></i>
+            </button>
+          </li>
         </ul>
       </div>
     </div>
@@ -283,10 +282,9 @@
 
         <!-- Placeholder: More Projects -->
         <div class="col-lg-8 col-md-10 fade-in">
-          <div class="project-card" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 280px; color: var(--text-muted); cursor: default; border-style: dashed !important;">
-            <i class="fas fa-plus-circle" style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.3;"></i>
-            <span style="font-weight: 600; font-size: 1.15rem;">More Projects Coming Soon</span>
-            <span style="font-size: 0.9rem; margin-top: 0.5rem; opacity: 0.55;">Add your projects here as you build them</span>
+          <div class="project-card project-placeholder">
+            <i class="fas fa-plus-circle"></i>
+            <span>More Projects Coming Soon</span>
           </div>
         </div>
 
@@ -301,20 +299,6 @@
         <span class="section-label">Contact</span>
         <h2 class="section-title">Get In Touch</h2>
         <div class="section-divider"></div>
-      </div>
-      <div class="contact-row fade-in">
-        <a class="contact-item" href="mailto:shaikeren877@gmail.com">
-          <i class="fas fa-envelope"></i>
-          <span>shaikeren877@gmail.com</span>
-        </a>
-        <a class="contact-item" href="https://github.com/KerenShay877" target="_blank">
-          <i class="fab fa-github"></i>
-          <span>KerenShay877</span>
-        </a>
-        <a class="contact-item" href="https://www.linkedin.com/in/kerenshay/" target="_blank">
-          <i class="fab fa-linkedin-in"></i>
-          <span>kerenshay</span>
-        </a>
       </div>
       <div class="contact-socials fade-in">
         <a class="btn-social github" href="https://github.com/KerenShay877" target="_blank" aria-label="GitHub">
