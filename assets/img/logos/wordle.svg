@@ -1,21 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 60" fill="none">
-  <rect x="2" y="2" width="16" height="16" rx="3" fill="#538d4e"/>
-  <rect x="22" y="2" width="16" height="16" rx="3" fill="#538d4e"/>
-  <rect x="42" y="2" width="16" height="16" rx="3" fill="#538d4e"/>
-  <rect x="62" y="2" width="16" height="16" rx="3" fill="#538d4e"/>
-  <rect x="82" y="2" width="16" height="16" rx="3" fill="#538d4e"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" width="300" height="120" fill="none">
+  <rect x="14" y="8" width="48" height="48" rx="6" fill="#538d4e"/>
+  <rect x="70" y="8" width="48" height="48" rx="6" fill="#538d4e"/>
+  <rect x="126" y="8" width="48" height="48" rx="6" fill="#538d4e"/>
+  <rect x="182" y="8" width="48" height="48" rx="6" fill="#538d4e"/>
+  <rect x="238" y="8" width="48" height="48" rx="6" fill="#538d4e"/>
 
-  <rect x="2" y="22" width="16" height="16" rx="3" fill="#b59f3b"/>
-  <rect x="22" y="22" width="16" height="16" rx="3" fill="#b59f3b"/>
-  <rect x="42" y="22" width="16" height="16" rx="3" fill="#3a3a3c"/>
-  <rect x="62" y="22" width="16" height="16" rx="3" fill="#3a3a3c"/>
-  <rect x="82" y="22" width="16" height="16" rx="3" fill="#3a3a3c"/>
-
-  <rect x="2" y="42" width="16" height="16" rx="3" fill="#3a3a3c"/>
-  <rect x="22" y="42" width="16" height="16" rx="3" fill="#3a3a3c"/>
-  <rect x="42" y="42" width="16" height="16" rx="3" fill="#3a3a3c"/>
-  <rect x="62" y="42" width="16" height="16" rx="3" fill="#3a3a3c"/>
-  <rect x="82" y="42" width="16" height="16" rx="3" fill="#3a3a3c"/>
-
-  <text x="110" y="39" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#66bb6a" letter-spacing="3">WORDLE</text>
+  <text x="150" y="100" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#66bb6a" letter-spacing="4" text-anchor="middle">WORDLE</text>
 </svg>
